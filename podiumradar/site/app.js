@@ -60,7 +60,7 @@ let BAD=0;
     ook:Array.isArray(r.ook)?r.ook.filter(o=>o&&typeof o==="object"&&typeof o.v==="string"&&V[o.v]&&o.v!==r.v).slice(0,8).map(o=>({v:o.v,url:/^https?:\/\/[^\s<>"]+$/i.test(String(o.url||"").trim().replace(/ /g,"%20"))?String(o.url).trim().replace(/ /g,"%20"):""})):[]});
 }catch(err){BAD++} });   // een rij die niet te lezen is wordt overgeslagen
 if(!EV.length){ document.querySelector("#main").innerHTML='<div class="empty"><strong>De agenda is leeg of kon niet gelezen worden</strong>Ververs de pagina. Blijft het zo, laat het weten aan degene die je de link gaf.</div>'; return }
-const SNAPSHOT=(()=>{try{const [dpart,t]=DATA.updated.split(" ");const [y,m,d]=dpart.split("-").map(Number);return d+" "+["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"][m-1]+" om "+t}catch{return "onbekend"}})();
+const SNAPSHOT=(()=>{try{const [dpart,t]=String(DATA.updated).split(" ");if(!/^\d{4}-\d\d-\d\d$/.test(dpart)||!/^\d\d:\d\d$/.test(t))return "onbekend";const [y,m,d]=dpart.split("-").map(Number);return d+" "+["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"][m-1]+" om "+t}catch{return "onbekend"}})();
 // Hoe oud is de agenda? (data.json: "JJJJ-MM-DD UU:MM", Nederlandse tijd) Na 36 uur staat er een waarschuwing boven de lijst
 const nlMs=(y,mo,d,h,mi)=>{const g=Date.UTC(y,mo-1,d,h,mi); try{const p=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Amsterdam",hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(new Date(g)).map(x=>[x.type,x.value])); return g-(Date.UTC(+p.year,p.month-1,+p.day,+p.hour,+p.minute)-g)}catch{return new Date(y,mo-1,d,h,mi).getTime()}};   // klokkijd in Nederland -> echt tijdstip
 const AGE_H=(()=>{const m=String(DATA.updated).match(/^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d)/);return m?(Date.now()-nlMs(+m[1],+m[2],+m[3],+m[4],+m[5]))/36e5:0})();
@@ -416,7 +416,7 @@ function filmRow(e){
       <div class="v">${esc(v.name)}, ${esc(v.city)}${c!==999?" · "+tShort(e.v):""}</div>
       <div class="ftimes">${times.map(x=>`<span class="${x.d===0&&x.time<=nm?"past":""}${x.status==="sold"?" soldt":""}">${hm(x.time)}</span>`).join("")}${more>0?`<span class="more">+${more}</span>`:""}</div>
       ${g.venues>1?`<div class="tt">ook in ${g.venues-1} ${g.venues===2?"andere bioscoop":"andere bioscopen"}</div>`:""}
-      ${price!=null?`<span class="tag price${price===0?" free":""}">${priceTxt(price)}</span>`:""}${e.dur?`<span class="tag">${e.dur} min</span>`:""}${g.all.some(x=>GO[x.id])?'<span class="tag going">✓ Ik ga</span>':""}</div>
+      ${price!=null?`<span class="tag price${price===0?" free":""}">${priceTxt(price)}</span>`:""}${e.dur?`<span class="tag">${esc(e.dur)} min</span>`:""}${g.all.some(x=>GO[x.id])?'<span class="tag going">✓ Ik ga</span>':""}</div>
     <i class="chev" aria-hidden="true">›</i>
   </div>`;
 }
