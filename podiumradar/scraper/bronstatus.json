@@ -36,7 +36,7 @@
 "ok": "2026-12-15"
 },
 "Amare|concert": {
-"n": 29,
+"n": 59,
 "ok": "2026-12-15"
 },
 "Amphion|thea": {
@@ -172,7 +172,7 @@
 "ok": "2026-12-15"
 },
 "Blauwe Kei, Theater aan de Noordkade|thea": {
-"n": 33,
+"n": 69,
 "ok": "2026-12-15"
 },
 "Bluesroute Helmond|festival": {
@@ -240,7 +240,7 @@
 "ok": "2026-12-15"
 },
 "Castellum Theater & Film|thea": {
-"n": 52,
+"n": 51,
 "ok": "2026-12-15"
 },
 "Centraal Museum|museum": {
@@ -376,8 +376,8 @@
 "ok": "2026-12-15"
 },
 "De Doelen|concert": {
-"n": 158,
-"ok": "2026-12-13"
+"n": 154,
+"ok": "2026-12-15"
 },
 "De Fabriek|film": {
 "n": 4,
@@ -396,7 +396,7 @@
 "ok": "2026-12-15"
 },
 "De Lawei|thea": {
-"n": 39,
+"n": 245,
 "ok": "2026-12-15"
 },
 "De Lieve Vrouw|film": {
@@ -416,7 +416,7 @@
 "ok": "2026-12-15"
 },
 "De Nobelaer|thea": {
-"n": 21,
+"n": 13,
 "ok": "2026-12-15"
 },
 "De Parade|festival": {
@@ -660,7 +660,7 @@
 "ok": "2026-12-15"
 },
 "Focus Filmtheater|film": {
-"n": 168,
+"n": 167,
 "ok": "2026-12-15"
 },
 "Fontys Academy of the Arts (FHK)|thea": {
@@ -728,7 +728,7 @@
 "ok": "2026-12-15"
 },
 "Goudse Schouwburg|thea": {
-"n": 222,
+"n": 221,
 "ok": "2026-12-15"
 },
 "Grachtenfestival|festival": {
@@ -816,7 +816,7 @@
 "ok": "2026-12-15"
 },
 "Het Nationale Theater (Koninklijke Schouwburg)|thea": {
-"n": 106,
+"n": 185,
 "ok": "2026-12-15"
 },
 "Het Nieuwe Instituut|museum": {
@@ -888,7 +888,7 @@
 "ok": "2026-12-15"
 },
 "Isala Theater|thea": {
-"n": 79,
+"n": 143,
 "ok": "2026-12-15"
 },
 "Jazz Podium Goirle|pop": {
@@ -980,7 +980,7 @@
 "ok": "2026-12-15"
 },
 "Kunstlinie (v/h Schouwburg Almere/KAF)|thea": {
-"n": 23,
+"n": 22,
 "ok": "2026-12-15"
 },
 "Kunstmuseum Den Haag|museum": {
@@ -1004,7 +1004,7 @@
 "ok": "2026-12-15"
 },
 "LantarenVenster|film": {
-"n": 515,
+"n": 512,
 "ok": "2026-12-15"
 },
 "Le Guess Who?|festival": {
@@ -1100,7 +1100,7 @@
 "ok": "2026-12-15"
 },
 "Markant Theater Maashorst|thea": {
-"n": 49,
+"n": 184,
 "ok": "2026-12-15"
 },
 "MartiniPlaza|arena": {
@@ -1268,7 +1268,7 @@
 "ok": "2026-12-15"
 },
 "Muziekgebouw aan 't IJ|concert": {
-"n": 40,
+"n": 119,
 "ok": "2026-12-15"
 },
 "Muziekgieterij|pop": {
@@ -1292,7 +1292,7 @@
 "ok": "2026-12-15"
 },
 "Natlab|film": {
-"n": 31,
+"n": 44,
 "ok": "2026-12-15"
 },
 "Natuurmuseum Brabant|museum": {
@@ -1428,8 +1428,8 @@
 "ok": "2026-12-02"
 },
 "Parktheater Eindhoven|thea": {
-"n": 292,
-"ok": "2026-12-14"
+"n": 84,
+"ok": "2026-12-15"
 },
 "Pathé Tilburg Centrum|film": {
 "n": 0,
@@ -1488,7 +1488,7 @@
 "ok": "2026-12-15"
 },
 "Posthuis Theater|thea": {
-"n": 18,
+"n": 140,
 "ok": "2026-12-15"
 },
 "Pride Amsterdam|festival": {
@@ -1564,7 +1564,7 @@
 "ok": "2026-12-15"
 },
 "Schouwburg De Kring|thea": {
-"n": 23,
+"n": 218,
 "ok": "2026-12-15"
 },
 "Schouwburg Hengelo|thea": {
@@ -1584,7 +1584,7 @@
 "ok": "2026-12-15"
 },
 "Schuur (Filmschuur)|film": {
-"n": 18,
+"n": 20,
 "ok": "2026-12-15"
 },
 "Simplon|pop": {
@@ -1592,7 +1592,7 @@
 "ok": "2026-12-15"
 },
 "Singer Laren|museum": {
-"n": 62,
+"n": 72,
 "ok": "2026-12-15"
 },
 "Slachtstraat Filmtheater|film": {
@@ -1600,7 +1600,7 @@
 "ok": "2026-12-15"
 },
 "Slieker Film|film": {
-"n": 22,
+"n": 21,
 "ok": "2026-12-15"
 },
 "Slot Loevestein|museum": {
@@ -1636,7 +1636,7 @@
 "ok": "2026-12-15"
 },
 "Stadsschouwburg & De Vereeniging|concert": {
-"n": 13,
+"n": 59,
 "ok": "2026-12-15"
 },
 "Stadsschouwburg & Philharmonie Haarlem|thea": {
@@ -1648,7 +1648,7 @@
 "ok": "2026-12-15"
 },
 "Stadsschouwburg Utrecht|thea": {
-"n": 108,
+"n": 106,
 "ok": "2026-12-15"
 },
 "Stadstheater De Boemel|thea": {
@@ -1716,7 +1716,7 @@
 "ok": "2026-12-15"
 },
 "Theater Agnietenhof|thea": {
-"n": 18,
+"n": 63,
 "ok": "2026-12-15"
 },
 "Theater Amsterdam|thea": {
@@ -1728,12 +1728,12 @@
 "ok": "2026-12-15"
 },
 "Theater De Kampanje|thea": {
-"n": 55,
+"n": 141,
 "ok": "2026-12-15"
 },
 "Theater De Kom|thea": {
-"n": 166,
-"ok": "2026-12-14"
+"n": 77,
+"ok": "2026-12-15"
 },
 "Theater De Leest|thea": {
 "n": 0,
@@ -1744,7 +1744,7 @@
 "ok": "2026-12-15"
 },
 "Theater De Maagd|thea": {
-"n": 44,
+"n": 108,
 "ok": "2026-12-15"
 },
 "Theater De Maaspoort|thea": {
@@ -1764,7 +1764,7 @@
 "ok": "2026-12-15"
 },
 "Theater De Schalm|thea": {
-"n": 7,
+"n": 9,
 "ok": "2026-12-15"
 },
 "Theater De Stoep|thea": {
@@ -1792,11 +1792,11 @@
 "ok": "2026-12-15"
 },
 "Theater Orpheus|thea": {
-"n": 26,
+"n": 93,
 "ok": "2026-12-15"
 },
 "Theater Rotterdam (Schouwburg)|thea": {
-"n": 80,
+"n": 132,
 "ok": "2026-12-15"
 },
 "Theater Spant!|thea": {
@@ -1804,8 +1804,8 @@
 "ok": "2026-12-15"
 },
 "Theater Zuidplein|thea": {
-"n": 87,
-"ok": "2026-12-14"
+"n": 136,
+"ok": "2026-12-15"
 },
 "Theater aan de Parade|thea": {
 "n": 8,
@@ -1816,11 +1816,11 @@
 "ok": "2026-12-15"
 },
 "Theater aan het Vrijthof|thea": {
-"n": 238,
+"n": 237,
 "ok": "2026-12-15"
 },
 "Theater de Veste|thea": {
-"n": 28,
+"n": 77,
 "ok": "2026-12-15"
 },
 "Theater na de Dam|festival": {
@@ -1876,7 +1876,7 @@
 "ok": "2026-12-15"
 },
 "Van Abbemuseum|museum": {
-"n": 10,
+"n": 11,
 "ok": "2026-12-15"
 },
 "Van Gogh Museum|museum": {
