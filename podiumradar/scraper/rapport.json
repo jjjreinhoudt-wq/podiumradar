@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-23 07:36",
- "werkt": 406,
+ "datum": "2026-12-24 08:15",
+ "werkt": 410,
  "totaal": 495,
  "bronnen": [
   {
@@ -139,7 +139,7 @@
    "lokaal": false,
    "site": "bevrijdingsfestivalutrecht.nl",
    "antwoorden": {
-    "timeout": 1
+    "200": 1
    }
   },
   {
@@ -203,7 +203,7 @@
    "lokaal": false,
    "site": "schouwburgconcertzaaltilburg.nl",
    "antwoorden": {
-    "200": 65
+    "200": 64
    }
   },
   {
@@ -291,17 +291,6 @@
    "lokaal": true,
    "site": "hollandfestival.nl",
    "antwoorden": {}
-  },
-  {
-   "name": "Huntenpop",
-   "type": "festival",
-   "items": 0,
-   "niet_op_tijd": false,
-   "lokaal": false,
-   "site": "huntenpop.nl",
-   "antwoorden": {
-    "timeout": 1
-   }
   },
   {
    "name": "International Film Festival Rotterdam (IFFR)",
@@ -509,17 +498,6 @@
    }
   },
   {
-   "name": "Concordia",
-   "type": "film",
-   "items": 0,
-   "niet_op_tijd": false,
-   "lokaal": false,
-   "site": "concordia.nl",
-   "antwoorden": {
-    "robots": 1
-   }
-  },
-  {
    "name": "Corso Bioscoop",
    "type": "film",
    "items": 0,
@@ -614,17 +592,6 @@
    "antwoorden": {}
   },
   {
-   "name": "Rialto De Pijp",
-   "type": "film",
-   "items": 0,
-   "niet_op_tijd": false,
-   "lokaal": false,
-   "site": "depijp.rialtofilm.nl",
-   "antwoorden": {
-    "robots": 1
-   }
-  },
-  {
    "name": "Frans Hals Museum",
    "type": "museum",
    "items": 0,
@@ -643,7 +610,7 @@
    "lokaal": false,
    "site": "nieuweinstituut.nl",
    "antwoorden": {
-    "200": 8
+    "200": 16
    }
   },
   {
@@ -736,6 +703,17 @@
    }
   },
   {
+   "name": "Stichting Erfgoed Goirle / Museum De Schutsboom",
+   "type": "museum",
+   "items": 0,
+   "niet_op_tijd": false,
+   "lokaal": false,
+   "site": "erfgoedgoirle.nl",
+   "antwoorden": {
+    "200": 1
+   }
+  },
+  {
    "name": "Teylers Museum",
    "type": "museum",
    "items": 0,
@@ -797,17 +775,6 @@
    "antwoorden": {}
   },
   {
-   "name": "Cultuurhuis De Cammeleur",
-   "type": "thea",
-   "items": 0,
-   "niet_op_tijd": false,
-   "lokaal": false,
-   "site": "decammeleur.nl",
-   "antwoorden": {
-    "robots": 1
-   }
-  },
-  {
    "name": "De Rijswijkse Schouwburg",
    "type": "thea",
    "items": 0,
@@ -852,7 +819,7 @@
    "site": "natlab.nl",
    "antwoorden": {
     "200": 7,
-    "403": 19
+    "403": 17
    }
   },
   {
@@ -894,18 +861,6 @@
    }
   },
   {
-   "name": "Theater De Schalm",
-   "type": "thea",
-   "items": 0,
-   "niet_op_tijd": false,
-   "lokaal": false,
-   "site": "deschalm.com",
-   "antwoorden": {
-    "200": 5,
-    "403": 35
-   }
-  },
-  {
    "name": "Theater FIGI",
    "type": "thea",
    "items": 0,
@@ -939,12 +894,12 @@
   {
    "name": "Brabanthallen",
    "type": "arena",
-   "items": 42,
+   "items": 41,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "brabanthallen.nl",
    "antwoorden": {
-    "200": 12
+    "200": 39
    }
   },
   {
@@ -983,23 +938,23 @@
   {
    "name": "MECC Maastricht",
    "type": "arena",
-   "items": 92,
+   "items": 96,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "mecc.nl",
    "antwoorden": {
-    "200": 124
+    "200": 71
    }
   },
   {
    "name": "MartiniPlaza",
    "type": "arena",
-   "items": 6,
+   "items": 5,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "martiniplaza.nl",
    "antwoorden": {
-    "200": 6
+    "200": 5
    }
   },
   {
@@ -1021,7 +976,7 @@
    "lokaal": false,
    "site": "altstadt.nl",
    "antwoorden": {
-    "200": 9
+    "200": 10
    }
   },
   {
@@ -1038,12 +993,12 @@
   {
    "name": "Café Weemoed",
    "type": "cafe",
-   "items": 2,
+   "items": 3,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cafeweemoed.nl",
    "antwoorden": {
-    "200": 1
+    "200": 2
    }
   },
   {
@@ -1060,12 +1015,12 @@
   {
    "name": "Cul de Sac",
    "type": "cafe",
-   "items": 1,
+   "items": 3,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "culdesactilburg.nl",
    "antwoorden": {
-    "200": 2
+    "200": 4
    }
   },
   {
@@ -1076,7 +1031,7 @@
    "lokaal": false,
    "site": "littledevil.nl",
    "antwoorden": {
-    "200": 7
+    "200": 8
    }
   },
   {
@@ -1099,13 +1054,13 @@
    "lokaal": false,
    "site": "bimhuis.nl",
    "antwoorden": {
-    "200": 14
+    "200": 15
    }
   },
   {
    "name": "De Doelen",
    "type": "concert",
-   "items": 119,
+   "items": 117,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "dedoelen.nl",
@@ -1122,7 +1077,7 @@
    "lokaal": false,
    "site": "grotekerkbreda.nl",
    "antwoorden": {
-    "200": 13
+    "200": 14
    }
   },
   {
@@ -1172,12 +1127,12 @@
   {
    "name": "Muziekgebouw Eindhoven (MgE)",
    "type": "concert",
-   "items": 195,
+   "items": 192,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "mge.nl",
    "antwoorden": {
-    "200": 193
+    "200": 191
    }
   },
   {
@@ -1211,7 +1166,7 @@
    "lokaal": false,
    "site": "spotgroningen.nl",
    "antwoorden": {
-    "200": 228
+    "200": 234
    }
   },
   {
@@ -1240,12 +1195,12 @@
   {
    "name": "Willem Twee Toonzaal (W2)",
    "type": "concert",
-   "items": 51,
+   "items": 50,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "willem-twee.nl",
    "antwoorden": {
-    "200": 34
+    "200": 31
    }
   },
   {
@@ -1750,6 +1705,17 @@
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "havenfeestenbreda.nl",
+   "antwoorden": {
+    "200": 1
+   }
+  },
+  {
+   "name": "Huntenpop",
+   "type": "festival",
+   "items": 1,
+   "niet_op_tijd": false,
+   "lokaal": false,
+   "site": "huntenpop.nl",
    "antwoorden": {
     "200": 1
    }
@@ -2373,12 +2339,12 @@
   {
    "name": "Bioscopen Leiden (Kijkhuis, Lido, Trianon)",
    "type": "film",
-   "items": 538,
+   "items": 496,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "bioscopenleiden.nl",
    "antwoorden": {
-    "200": 67
+    "200": 64
    }
   },
   {
@@ -2395,7 +2361,7 @@
   {
    "name": "Cinecenter",
    "type": "film",
-   "items": 163,
+   "items": 145,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cinecenter.nl",
@@ -2406,7 +2372,7 @@
   {
    "name": "Cinecitta",
    "type": "film",
-   "items": 220,
+   "items": 192,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cinecittatilburg.nl",
@@ -2444,7 +2410,7 @@
    "lokaal": false,
    "site": "cinemagouda.nl",
    "antwoorden": {
-    "200": 75
+    "200": 86
    }
   },
   {
@@ -2455,6 +2421,17 @@
    "lokaal": false,
    "site": "cinemaoostereiland.nl",
    "antwoorden": {}
+  },
+  {
+   "name": "Concordia",
+   "type": "film",
+   "items": 67,
+   "niet_op_tijd": false,
+   "lokaal": false,
+   "site": "concordia.nl",
+   "antwoorden": {
+    "200": 59
+   }
   },
   {
    "name": "Cultureel Centrum Elckerlyc (Filmclub)",
@@ -2470,68 +2447,69 @@
   {
    "name": "Cultureel Centrum Jan van Besouw (Beschouwfilm/filmavond)",
    "type": "film",
-   "items": 2,
+   "items": 4,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "janvanbesouw.nl",
    "antwoorden": {
-    "200": 72
+    "200": 99,
+    "timeout": 82
    }
   },
   {
    "name": "De Cacaofabriek",
    "type": "film",
-   "items": 212,
+   "items": 152,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cacaofabriek.nl",
    "antwoorden": {
-    "200": 72
+    "200": 64
    }
   },
   {
    "name": "De Fabriek",
    "type": "film",
-   "items": 13,
+   "items": 7,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "de-fabriek.nl",
    "antwoorden": {
-    "200": 14
+    "200": 11
    }
   },
   {
    "name": "De FilmHallen",
    "type": "film",
-   "items": 376,
+   "items": 334,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmhallen.nl",
    "antwoorden": {
-    "200": 63
+    "200": 69
    }
   },
   {
    "name": "De Lieve Vrouw",
    "type": "film",
-   "items": 177,
+   "items": 190,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lievevrouw.nl",
    "antwoorden": {
     "200": 20,
-    "403": 22
+    "403": 11
    }
   },
   {
    "name": "De Uitkijk",
    "type": "film",
-   "items": 14,
+   "items": 13,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "uitkijk.nl",
    "antwoorden": {
-    "200": 16
+    "200": 15
    }
   },
   {
@@ -2546,45 +2524,45 @@
   {
    "name": "Filmhuis Alkmaar",
    "type": "film",
-   "items": 42,
+   "items": 40,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmhuisalkmaar.nl",
    "antwoorden": {
-    "200": 37
+    "200": 35
    }
   },
   {
    "name": "Filmhuis Bussum",
    "type": "film",
-   "items": 14,
+   "items": 10,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmhuisbussum.nl",
    "antwoorden": {
-    "200": 27
+    "200": 19
    }
   },
   {
    "name": "Filmhuis Den Haag",
    "type": "film",
-   "items": 80,
+   "items": 79,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmhuisdenhaag.nl",
    "antwoorden": {
-    "200": 83
+    "200": 81
    }
   },
   {
    "name": "Filmhuis Lumen",
    "type": "film",
-   "items": 15,
+   "items": 13,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmhuis-lumen.nl",
    "antwoorden": {
-    "200": 16
+    "200": 14
    }
   },
   {
@@ -2601,18 +2579,18 @@
   {
    "name": "Filmkoepel",
    "type": "film",
-   "items": 265,
+   "items": 249,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmkoepel.nl",
    "antwoorden": {
-    "200": 42
+    "200": 38
    }
   },
   {
    "name": "Filmtheater Fraterhuis",
    "type": "film",
-   "items": 69,
+   "items": 60,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmtheaterfraterhuis.nl",
@@ -2621,12 +2599,12 @@
   {
    "name": "Filmtheater Hilversum",
    "type": "film",
-   "items": 86,
+   "items": 83,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "filmtheaterhilversum.nl",
    "antwoorden": {
-    "200": 83
+    "200": 80
    }
   },
   {
@@ -2641,7 +2619,7 @@
   {
    "name": "Focus Filmtheater",
    "type": "film",
-   "items": 188,
+   "items": 193,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "focusarnhem.nl",
@@ -2650,40 +2628,40 @@
   {
    "name": "Forum Groningen (film)",
    "type": "film",
-   "items": 172,
+   "items": 143,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "forum.nl",
    "antwoorden": {
-    "200": 150
+    "200": 109
    }
   },
   {
    "name": "Het Ketelhuis",
    "type": "film",
-   "items": 102,
+   "items": 97,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "ketelhuis.nl",
    "antwoorden": {
-    "200": 15
+    "200": 14
    }
   },
   {
    "name": "KINO",
    "type": "film",
-   "items": 302,
+   "items": 275,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "kinorotterdam.nl",
    "antwoorden": {
-    "200": 62
+    "200": 56
    }
   },
   {
    "name": "LAB-1",
    "type": "film",
-   "items": 318,
+   "items": 324,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lab-1.nl",
@@ -2694,18 +2672,18 @@
   {
    "name": "LAB111",
    "type": "film",
-   "items": 96,
+   "items": 101,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lab111.nl",
    "antwoorden": {
-    "200": 87
+    "200": 94
    }
   },
   {
    "name": "LantarenVenster",
    "type": "film",
-   "items": 331,
+   "items": 317,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lantarenvenster.nl",
@@ -2716,7 +2694,7 @@
   {
    "name": "Ledeltheater",
    "type": "film",
-   "items": 10,
+   "items": 11,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "ledeltheater.nl",
@@ -2727,18 +2705,18 @@
   {
    "name": "Louis Hartlooper Complex",
    "type": "film",
-   "items": 396,
+   "items": 377,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "hartlooper.nl",
    "antwoorden": {
-    "200": 50
+    "200": 46
    }
   },
   {
    "name": "Lumière",
    "type": "film",
-   "items": 254,
+   "items": 258,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lumiere.nl",
@@ -2747,86 +2725,97 @@
   {
    "name": "Luxor Filmtheater",
    "type": "film",
-   "items": 41,
+   "items": 38,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "luxorzutphen.nl",
    "antwoorden": {
-    "200": 81
+    "200": 76
    }
   },
   {
    "name": "Natlab",
    "type": "film",
-   "items": 95,
+   "items": 71,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "natlab.nl",
    "antwoorden": {
     "200": 7,
-    "403": 19
+    "403": 17
+   }
+  },
+  {
+   "name": "Rialto De Pijp",
+   "type": "film",
+   "items": 55,
+   "niet_op_tijd": false,
+   "lokaal": false,
+   "site": "depijp.rialtofilm.nl",
+   "antwoorden": {
+    "200": 13
    }
   },
   {
    "name": "Schuur (Filmschuur)",
    "type": "film",
-   "items": 22,
+   "items": 21,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "schuur.nl",
    "antwoorden": {
-    "200": 23
+    "200": 22
    }
   },
   {
    "name": "Slachtstraat Filmtheater",
    "type": "film",
-   "items": 244,
+   "items": 220,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "slachtstraat.nl",
    "antwoorden": {
-    "200": 59
+    "200": 62
    }
   },
   {
    "name": "Slieker Film",
    "type": "film",
-   "items": 30,
+   "items": 28,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "sliekerfilm.nl",
    "antwoorden": {
-    "200": 32
+    "200": 30
    }
   },
   {
    "name": "Springhaver",
    "type": "film",
-   "items": 154,
+   "items": 144,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "springhaver.nl",
    "antwoorden": {
-    "200": 60
+    "200": 55
    }
   },
   {
    "name": "Studio/K",
    "type": "film",
-   "items": 31,
+   "items": 29,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "studio-k.nu",
    "antwoorden": {
-    "200": 27,
+    "200": 26,
     "404": 1
    }
   },
   {
    "name": "The Movies",
    "type": "film",
-   "items": 193,
+   "items": 176,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "themovies.nl",
@@ -2837,7 +2826,7 @@
   {
    "name": "Theater Dakota",
    "type": "film",
-   "items": 23,
+   "items": 22,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theaterdakota.nl",
@@ -2853,18 +2842,18 @@
    "lokaal": false,
    "site": "tiliander.com",
    "antwoorden": {
-    "200": 46
+    "200": 41
    }
   },
   {
    "name": "Verkadefabriek (filmtheater)",
    "type": "film",
-   "items": 339,
+   "items": 335,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "verkadefabriek.nl",
    "antwoorden": {
-    "200": 72
+    "200": 56
    }
   },
   {
@@ -2917,24 +2906,24 @@
    "lokaal": false,
    "site": "batavialand.nl",
    "antwoorden": {
-    "200": 2
+    "200": 10
    }
   },
   {
    "name": "CODA Museum",
    "type": "museum",
-   "items": 170,
+   "items": 166,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "coda-apeldoorn.nl",
    "antwoorden": {
-    "200": 71
+    "200": 70
    }
   },
   {
    "name": "Centraal Museum",
    "type": "museum",
-   "items": 12,
+   "items": 13,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "centraalmuseum.nl",
@@ -2978,12 +2967,12 @@
   {
    "name": "Design Museum Den Bosch",
    "type": "museum",
-   "items": 10,
+   "items": 9,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "designmuseum.nl",
    "antwoorden": {
-    "200": 11
+    "200": 10
    }
   },
   {
@@ -3005,7 +2994,7 @@
    "lokaal": false,
    "site": "dordrechtsmuseum.nl",
    "antwoorden": {
-    "200": 17
+    "200": 16
    }
   },
   {
@@ -3055,12 +3044,12 @@
   {
    "name": "Forum Groningen",
    "type": "museum",
-   "items": 288,
+   "items": 273,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "forum.nl",
    "antwoorden": {
-    "200": 150
+    "200": 109
    }
   },
   {
@@ -3071,7 +3060,7 @@
    "lokaal": false,
    "site": "fotomuseumdenhaag.nl",
    "antwoorden": {
-    "200": 3
+    "200": 4
    }
   },
   {
@@ -3126,7 +3115,7 @@
    "lokaal": false,
    "site": "grotekerkbreda.nl",
    "antwoorden": {
-    "200": 13
+    "200": 14
    }
   },
   {
@@ -3165,12 +3154,12 @@
   {
    "name": "Het Noordbrabants Museum",
    "type": "museum",
-   "items": 106,
+   "items": 105,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "hetnoordbrabantsmuseum.nl",
    "antwoorden": {
-    "200": 124
+    "200": 123
    }
   },
   {
@@ -3214,7 +3203,7 @@
    "lokaal": false,
    "site": "jck.nl",
    "antwoorden": {
-    "200": 13
+    "200": 12
    }
   },
   {
@@ -3236,7 +3225,7 @@
    "lokaal": false,
    "site": "kasteeldehaar.nl",
    "antwoorden": {
-    "200": 4
+    "200": 5
    }
   },
   {
@@ -3396,12 +3385,12 @@
   {
    "name": "Museum Beelden aan Zee",
    "type": "museum",
-   "items": 10,
+   "items": 15,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "beeldenaanzee.nl",
    "antwoorden": {
-    "200": 11
+    "200": 16
    }
   },
   {
@@ -3423,7 +3412,7 @@
    "lokaal": false,
    "site": "catharijneconvent.nl",
    "antwoorden": {
-    "200": 30
+    "200": 31
    }
   },
   {
@@ -3550,23 +3539,23 @@
   {
    "name": "Museum de Fundatie",
    "type": "museum",
-   "items": 13,
+   "items": 12,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "museumdefundatie.nl",
    "antwoorden": {
-    "200": 12
+    "200": 10
    }
   },
   {
    "name": "Museum van Bommel van Dam",
    "type": "museum",
-   "items": 33,
+   "items": 32,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "vanbommelvandam.nl",
    "antwoorden": {
-    "200": 33
+    "200": 32
    }
   },
   {
@@ -3599,7 +3588,7 @@
    "lokaal": false,
    "site": "natuurmuseumbrabant.nl",
    "antwoorden": {
-    "200": 26
+    "200": 27
    }
   },
   {
@@ -3610,7 +3599,7 @@
    "lokaal": false,
    "site": "nederlandsfotomuseum.nl",
    "antwoorden": {
-    "200": 9,
+    "200": 14,
     "404": 2
    }
   },
@@ -3633,7 +3622,7 @@
    "lokaal": false,
    "site": "nxtmuseum.com",
    "antwoorden": {
-    "200": 23
+    "200": 63
    }
   },
   {
@@ -3644,7 +3633,7 @@
    "lokaal": false,
    "site": "oorlogsmuseum.nl",
    "antwoorden": {
-    "200": 1
+    "200": 4
    }
   },
   {
@@ -3661,12 +3650,12 @@
   {
    "name": "Paleis Het Loo",
    "type": "museum",
-   "items": 2,
+   "items": 3,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "paleishetloo.nl",
    "antwoorden": {
-    "200": 17
+    "200": 18
    }
   },
   {
@@ -3688,7 +3677,7 @@
    "lokaal": false,
    "site": "rijksmuseumboerhaave.nl",
    "antwoorden": {
-    "200": 4
+    "200": 9
    }
   },
   {
@@ -3758,17 +3747,6 @@
    }
   },
   {
-   "name": "Stichting Erfgoed Goirle / Museum De Schutsboom",
-   "type": "museum",
-   "items": 4,
-   "niet_op_tijd": false,
-   "lokaal": false,
-   "site": "erfgoedgoirle.nl",
-   "antwoorden": {
-    "200": 7
-   }
-  },
-  {
    "name": "TextielMuseum",
    "type": "museum",
    "items": 7,
@@ -3813,12 +3791,12 @@
   {
    "name": "Van Gogh Village Nuenen",
    "type": "museum",
-   "items": 8,
+   "items": 7,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "vangoghvillagenuenen.nl",
    "antwoorden": {
-    "200": 9
+    "200": 8
    }
   },
   {
@@ -3829,18 +3807,18 @@
    "lokaal": false,
    "site": "vrijheidsmuseum.nl",
    "antwoorden": {
-    "200": 6
+    "200": 5
    }
   },
   {
    "name": "Wereldmuseum Amsterdam",
    "type": "museum",
-   "items": 13,
+   "items": 14,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "amsterdam.wereldmuseum.nl",
    "antwoorden": {
-    "200": 26
+    "200": 27
    }
   },
   {
@@ -3857,12 +3835,12 @@
   {
    "name": "Wereldmuseum Rotterdam",
    "type": "museum",
-   "items": 12,
+   "items": 13,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "rotterdam.wereldmuseum.nl",
    "antwoorden": {
-    "200": 17
+    "200": 19
    }
   },
   {
@@ -3873,7 +3851,7 @@
    "lokaal": false,
    "site": "zaansmuseum.nl",
    "antwoorden": {
-    "200": 12
+    "200": 13
    }
   },
   {
@@ -3904,13 +3882,13 @@
    "lokaal": false,
    "site": "013.nl",
    "antwoorden": {
-    "200": 54
+    "200": 57
    }
   },
   {
    "name": "AFAS Live",
    "type": "pop",
-   "items": 111,
+   "items": 110,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "afaslive.nl",
@@ -3954,12 +3932,12 @@
   {
    "name": "Burgerweeshuis",
    "type": "pop",
-   "items": 50,
+   "items": 51,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "burgerweeshuis.nl",
    "antwoorden": {
-    "200": 49
+    "200": 50
    }
   },
   {
@@ -3976,29 +3954,29 @@
   {
    "name": "De Cacaofabriek",
    "type": "pop",
-   "items": 276,
+   "items": 263,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cacaofabriek.nl",
    "antwoorden": {
-    "200": 72
+    "200": 64
    }
   },
   {
    "name": "De Groene Engel",
    "type": "pop",
-   "items": 88,
+   "items": 87,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "groene-engel.nl",
    "antwoorden": {
-    "200": 34
+    "200": 33
    }
   },
   {
    "name": "De Helling",
    "type": "pop",
-   "items": 60,
+   "items": 59,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "dehelling.nl",
@@ -4036,18 +4014,18 @@
    "lokaal": false,
    "site": "vorstin.nl",
    "antwoorden": {
-    "200": 39
+    "200": 38
    }
   },
   {
    "name": "Doornroosje",
    "type": "pop",
-   "items": 176,
+   "items": 178,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "doornroosje.nl",
    "antwoorden": {
-    "200": 14
+    "200": 18
    }
   },
   {
@@ -4058,18 +4036,18 @@
    "lokaal": false,
    "site": "dynamo-eindhoven.nl",
    "antwoorden": {
-    "200": 30
+    "200": 33
    }
   },
   {
    "name": "ECI Cultuurfabriek",
    "type": "pop",
-   "items": 90,
+   "items": 72,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "ecicultuurfabriek.nl",
    "antwoorden": {
-    "200": 3
+    "200": 7
    }
   },
   {
@@ -4080,7 +4058,7 @@
    "lokaal": false,
    "site": "ekko.nl",
    "antwoorden": {
-    "200": 37
+    "200": 41
    }
   },
   {
@@ -4091,7 +4069,7 @@
    "lokaal": false,
    "site": "effenaar.nl",
    "antwoorden": {
-    "200": 109
+    "200": 105
    }
   },
   {
@@ -4102,7 +4080,7 @@
    "lokaal": false,
    "site": "fluor033.nl",
    "antwoorden": {
-    "200": 44
+    "200": 41
    }
   },
   {
@@ -4119,35 +4097,35 @@
   {
    "name": "Grenswerk",
    "type": "pop",
-   "items": 76,
+   "items": 75,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "grenswerk.nl",
    "antwoorden": {
-    "200": 67,
+    "200": 64,
     "404": 2
    }
   },
   {
    "name": "Hall of Fame",
    "type": "pop",
-   "items": 30,
+   "items": 31,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "hall-fame.nl",
    "antwoorden": {
-    "200": 33
+    "200": 36
    }
   },
   {
    "name": "Hedon",
    "type": "pop",
-   "items": 110,
+   "items": 111,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "hedon-zwolle.nl",
    "antwoorden": {
-    "200": 103
+    "200": 105
    }
   },
   {
@@ -4158,40 +4136,42 @@
    "lokaal": false,
    "site": "ontdekpoort.nl",
    "antwoorden": {
-    "200": 99
+    "200": 149,
+    "404": 1
    }
   },
   {
    "name": "Iduna",
    "type": "pop",
-   "items": 39,
+   "items": 40,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "iduna.nl",
    "antwoorden": {
-    "200": 35
+    "200": 34
    }
   },
   {
    "name": "Jazz Podium Goirle",
    "type": "pop",
-   "items": 2,
+   "items": 4,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "janvanbesouw.nl",
    "antwoorden": {
-    "200": 72
+    "200": 99,
+    "timeout": 82
    }
   },
   {
    "name": "Luxor Live",
    "type": "pop",
-   "items": 15,
+   "items": 12,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "luxorlive.nl",
    "antwoorden": {
-    "200": 110
+    "200": 109
    }
   },
   {
@@ -4219,12 +4199,12 @@
   {
    "name": "Mezz",
    "type": "pop",
-   "items": 133,
+   "items": 136,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "mezz.nl",
    "antwoorden": {
-    "200": 115,
+    "200": 120,
     "400": 1
    }
   },
@@ -4236,7 +4216,7 @@
    "lokaal": false,
    "site": "muziekgieterij.nl",
    "antwoorden": {
-    "200": 2
+    "200": 4
    }
   },
   {
@@ -4247,18 +4227,18 @@
    "lokaal": false,
    "site": "neushoorn.nl",
    "antwoorden": {
-    "200": 78
+    "200": 77
    }
   },
   {
    "name": "Nobel (v/h Gebr. De Nobel)",
    "type": "pop",
-   "items": 92,
+   "items": 94,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "nobel.nl",
    "antwoorden": {
-    "200": 10
+    "200": 12
    }
   },
   {
@@ -4269,18 +4249,18 @@
    "lokaal": false,
    "site": "p3purmerend.nl",
    "antwoorden": {
-    "200": 16
+    "200": 15
    }
   },
   {
    "name": "P60",
    "type": "pop",
-   "items": 32,
+   "items": 31,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "p60.nl",
    "antwoorden": {
-    "200": 18
+    "200": 16
    }
   },
   {
@@ -4297,23 +4277,23 @@
   {
    "name": "Paard",
    "type": "pop",
-   "items": 126,
+   "items": 128,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "paard.nl",
    "antwoorden": {
-    "200": 119
+    "200": 121
    }
   },
   {
    "name": "Paradiso",
    "type": "pop",
-   "items": 252,
+   "items": 253,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "paradiso.nl",
    "antwoorden": {
-    "200": 23
+    "200": 16
    }
   },
   {
@@ -4324,7 +4304,7 @@
    "lokaal": false,
    "site": "patronaat.nl",
    "antwoorden": {
-    "200": 21
+    "200": 19
    }
   },
   {
@@ -4341,12 +4321,12 @@
   {
    "name": "Podium Victorie",
    "type": "pop",
-   "items": 86,
+   "items": 87,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "podiumvictorie.nl",
    "antwoorden": {
-    "200": 84
+    "200": 85
    }
   },
   {
@@ -4357,18 +4337,18 @@
    "lokaal": false,
    "site": "poppodiumboerderij.nl",
    "antwoorden": {
-    "200": 14
+    "200": 63
    }
   },
   {
    "name": "Poppodium Phoenix",
    "type": "pop",
-   "items": 137,
+   "items": 138,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "poppodiumphoenix.nl",
    "antwoorden": {
-    "200": 71
+    "200": 135
    }
   },
   {
@@ -4396,7 +4376,7 @@
   {
    "name": "Rotown",
    "type": "pop",
-   "items": 104,
+   "items": 103,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "rotown.nl",
@@ -4423,7 +4403,7 @@
    "lokaal": false,
    "site": "tivolivredenburg.nl",
    "antwoorden": {
-    "200": 121
+    "200": 117
    }
   },
   {
@@ -4445,7 +4425,7 @@
    "lokaal": false,
    "site": "vera-groningen.nl",
    "antwoorden": {
-    "200": 3
+    "200": 5
    }
   },
   {
@@ -4456,7 +4436,7 @@
    "lokaal": false,
    "site": "willem-twee.nl",
    "antwoorden": {
-    "200": 34
+    "200": 31
    }
   },
   {
@@ -4471,19 +4451,19 @@
   {
    "name": "AFAS Circustheater Scheveningen",
    "type": "thea",
-   "items": 18,
+   "items": 17,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "stage-entertainment.nl",
    "antwoorden": {
-    "200": 38,
+    "200": 34,
     "404": 1
    }
   },
   {
    "name": "Agora Theater",
    "type": "thea",
-   "items": 87,
+   "items": 85,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "agora-lelystad.nl",
@@ -4494,7 +4474,7 @@
   {
    "name": "Amphion",
    "type": "thea",
-   "items": 196,
+   "items": 195,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "amphion.nl",
@@ -4505,35 +4485,35 @@
   {
    "name": "Atlas Theater",
    "type": "thea",
-   "items": 144,
+   "items": 142,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "atlastheater.nl",
    "antwoorden": {
-    "200": 145
+    "200": 142
    }
   },
   {
    "name": "Beatrix Theater",
    "type": "thea",
-   "items": 15,
+   "items": 13,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "stage-entertainment.nl",
    "antwoorden": {
-    "200": 38,
+    "200": 34,
     "404": 1
    }
   },
   {
    "name": "Blauwe Kei, Theater aan de Noordkade",
    "type": "thea",
-   "items": 8,
+   "items": 17,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "blauwekei.nl",
    "antwoorden": {
-    "200": 1,
+    "200": 2,
     "403": 2
    }
   },
@@ -4551,34 +4531,34 @@
   {
    "name": "Castellum Theater & Film",
    "type": "thea",
-   "items": 41,
+   "items": 40,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "castellum.nl",
    "antwoorden": {
-    "200": 35
+    "200": 32
    }
   },
   {
    "name": "Cpunt (v/h Schouwburg De Meerse)",
    "type": "thea",
-   "items": 160,
+   "items": 177,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cpunt.nl",
    "antwoorden": {
-    "200": 64
+    "200": 70
    }
   },
   {
    "name": "Cultura Ede",
    "type": "thea",
-   "items": 101,
+   "items": 132,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "cultura-ede.nl",
    "antwoorden": {
-    "200": 52
+    "200": 90
    }
   },
   {
@@ -4595,12 +4575,13 @@
   {
    "name": "Cultureel Centrum Jan van Besouw",
    "type": "thea",
-   "items": 55,
+   "items": 29,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "janvanbesouw.nl",
    "antwoorden": {
-    "200": 72
+    "200": 99,
+    "timeout": 82
    }
   },
   {
@@ -4622,13 +4603,24 @@
    "lokaal": false,
    "site": "tiliander.com",
    "antwoorden": {
-    "200": 46
+    "200": 41
+   }
+  },
+  {
+   "name": "Cultuurhuis De Cammeleur",
+   "type": "thea",
+   "items": 35,
+   "niet_op_tijd": false,
+   "lokaal": false,
+   "site": "decammeleur.nl",
+   "antwoorden": {
+    "200": 1
    }
   },
   {
    "name": "De Lawei",
    "type": "thea",
-   "items": 23,
+   "items": 22,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lawei.nl",
@@ -4640,13 +4632,13 @@
   {
    "name": "De Nieuwe Kolk",
    "type": "thea",
-   "items": 28,
+   "items": 27,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "denieuwekolk.nl",
    "antwoorden": {
-    "200": 26,
-    "403": 25
+    "200": 25,
+    "403": 24
    }
   },
   {
@@ -4657,7 +4649,7 @@
    "lokaal": false,
    "site": "denobelaer.nl",
    "antwoorden": {
-    "200": 5
+    "200": 6
    }
   },
   {
@@ -4668,7 +4660,7 @@
    "lokaal": false,
    "site": "devoorstevenne.nl",
    "antwoorden": {
-    "200": 8
+    "200": 9
    }
   },
   {
@@ -4701,7 +4693,7 @@
    "lokaal": false,
    "site": "factorium.nl",
    "antwoorden": {
-    "200": 5
+    "200": 6
    }
   },
   {
@@ -4729,12 +4721,12 @@
   {
    "name": "Goudse Schouwburg",
    "type": "thea",
-   "items": 216,
+   "items": 215,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "goudseschouwburg.nl",
    "antwoorden": {
-    "200": 79
+    "200": 76
    }
   },
   {
@@ -4745,13 +4737,13 @@
    "lokaal": false,
    "site": "hetgelehuisinprincenhage.com",
    "antwoorden": {
-    "200": 12
+    "200": 13
    }
   },
   {
    "name": "Het Nationale Theater (Koninklijke Schouwburg)",
    "type": "thea",
-   "items": 86,
+   "items": 82,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "hnt.nl",
@@ -4774,7 +4766,7 @@
   {
    "name": "Internationaal Theater Amsterdam (Stadsschouwburg)",
    "type": "thea",
-   "items": 218,
+   "items": 217,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "ita.nl",
@@ -4797,7 +4789,7 @@
   {
    "name": "Koninklijk Theater Carré",
    "type": "thea",
-   "items": 198,
+   "items": 195,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "carre.nl",
@@ -4808,18 +4800,18 @@
   {
    "name": "Kunstlinie (v/h Schouwburg Almere/KAF)",
    "type": "thea",
-   "items": 23,
+   "items": 24,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "kunstlinie.nl",
    "antwoorden": {
-    "200": 22
+    "200": 18
    }
   },
   {
    "name": "Leidse Schouwburg & Stadsgehoorzaal",
    "type": "thea",
-   "items": 237,
+   "items": 236,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "leidseschouwburg-stadsgehoorzaal.nl",
@@ -4830,12 +4822,12 @@
   {
    "name": "LocHal / Bibliotheek Midden-Brabant",
    "type": "thea",
-   "items": 111,
+   "items": 112,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lochal.nl",
    "antwoorden": {
-    "200": 112
+    "200": 107
    }
   },
   {
@@ -4846,41 +4838,41 @@
    "lokaal": false,
    "site": "luxortheater.nl",
    "antwoorden": {
-    "200": 13
+    "200": 10
    }
   },
   {
    "name": "Markant Theater Maashorst",
    "type": "thea",
-   "items": 25,
+   "items": 48,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "markantmaashorst.nl",
    "antwoorden": {
-    "200": 1,
+    "200": 2,
     "403": 2
    }
   },
   {
    "name": "Meervaart",
    "type": "thea",
-   "items": 10,
+   "items": 37,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "meervaart.nl",
    "antwoorden": {
-    "200": 10
+    "200": 39
    }
   },
   {
    "name": "Munttheater",
    "type": "thea",
-   "items": 10,
+   "items": 9,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "munttheater.nl",
    "antwoorden": {
-    "200": 10
+    "200": 9
    }
   },
   {
@@ -4955,12 +4947,12 @@
   {
    "name": "Schouwburg & Concertzaal Tilburg",
    "type": "thea",
-   "items": 116,
+   "items": 115,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "schouwburgconcertzaaltilburg.nl",
    "antwoorden": {
-    "200": 65
+    "200": 64
    }
   },
   {
@@ -4994,13 +4986,13 @@
    "lokaal": false,
    "site": "hetpark.nl",
    "antwoorden": {
-    "200": 225
+    "200": 21
    }
   },
   {
    "name": "Schouwburg Kunstmin",
    "type": "thea",
-   "items": 160,
+   "items": 159,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "kunstmin.nl",
@@ -5022,12 +5014,12 @@
   {
    "name": "Spoorpark Tilburg",
    "type": "thea",
-   "items": 9,
+   "items": 8,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "spoorparktilburg.nl",
    "antwoorden": {
-    "200": 10
+    "200": 9
    }
   },
   {
@@ -5055,12 +5047,12 @@
   {
    "name": "Stadsschouwburg Utrecht",
    "type": "thea",
-   "items": 124,
+   "items": 122,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "stadsschouwburg-utrecht.nl",
    "antwoorden": {
-    "200": 82
+    "200": 84
    }
   },
   {
@@ -5071,13 +5063,13 @@
    "lokaal": false,
    "site": "tilburgshoop.com",
    "antwoorden": {
-    "200": 9
+    "200": 14
    }
   },
   {
    "name": "Stadstheater Zoetermeer",
    "type": "thea",
-   "items": 173,
+   "items": 172,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "stadstheater.nl",
@@ -5088,7 +5080,7 @@
   {
    "name": "TAQA Theater De Vest",
    "type": "thea",
-   "items": 212,
+   "items": 211,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theaterdevest.nl",
@@ -5099,12 +5091,12 @@
   {
    "name": "Theater Agnietenhof",
    "type": "thea",
-   "items": 18,
+   "items": 9,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "agnietenhof.nl",
    "antwoorden": {
-    "200": 2,
+    "200": 1,
     "403": 2
    }
   },
@@ -5116,7 +5108,7 @@
    "lokaal": false,
    "site": "theateramsterdam.nl",
    "antwoorden": {
-    "200": 12
+    "200": 24
    }
   },
   {
@@ -5146,12 +5138,12 @@
   {
    "name": "Theater De Lievekamp",
    "type": "thea",
-   "items": 7,
+   "items": 5,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "lievekamp.nl",
    "antwoorden": {
-    "200": 8
+    "200": 9
    }
   },
   {
@@ -5169,7 +5161,7 @@
   {
    "name": "Theater De Maaspoort",
    "type": "thea",
-   "items": 198,
+   "items": 196,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "maaspoort.nl",
@@ -5191,7 +5183,7 @@
   {
    "name": "Theater De Oranjerie",
    "type": "thea",
-   "items": 71,
+   "items": 70,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theaterroermond.nl",
@@ -5211,14 +5203,26 @@
    }
   },
   {
+   "name": "Theater De Schalm",
+   "type": "thea",
+   "items": 4,
+   "niet_op_tijd": false,
+   "lokaal": false,
+   "site": "deschalm.com",
+   "antwoorden": {
+    "200": 12,
+    "403": 52
+   }
+  },
+  {
    "name": "Theater De Stoep",
    "type": "thea",
-   "items": 31,
+   "items": 30,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theaterdestoep.nl",
    "antwoorden": {
-    "200": 63
+    "200": 61
    }
   },
   {
@@ -5229,7 +5233,7 @@
    "lokaal": false,
    "site": "hanzehof.nl",
    "antwoorden": {
-    "200": 5
+    "200": 6
    }
   },
   {
@@ -5251,7 +5255,7 @@
    "lokaal": false,
    "site": "theaterspeelhuis.nl",
    "antwoorden": {
-    "200": 95
+    "200": 93
    }
   },
   {
@@ -5268,19 +5272,19 @@
   {
    "name": "Theater Orpheus",
    "type": "thea",
-   "items": 38,
+   "items": 18,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "orpheus.nl",
    "antwoorden": {
-    "200": 2,
+    "200": 1,
     "403": 2
    }
   },
   {
    "name": "Theater Rotterdam (Schouwburg)",
    "type": "thea",
-   "items": 98,
+   "items": 97,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theaterrotterdam.nl",
@@ -5297,19 +5301,19 @@
    "lokaal": false,
    "site": "spant.org",
    "antwoorden": {
-    "200": 11,
+    "200": 10,
     "500": 1
    }
   },
   {
    "name": "Theater Zuidplein",
    "type": "thea",
-   "items": 16,
+   "items": 31,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theaterzuidplein.nl",
    "antwoorden": {
-    "200": 1,
+    "200": 2,
     "403": 2
    }
   },
@@ -5327,23 +5331,23 @@
   {
    "name": "Theater aan de Schie",
    "type": "thea",
-   "items": 36,
+   "items": 35,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theateraandeschie.nl",
    "antwoorden": {
-    "200": 63
+    "200": 62
    }
   },
   {
    "name": "Theater aan het Vrijthof",
    "type": "thea",
-   "items": 238,
+   "items": 233,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "theateraanhetvrijthof.nl",
    "antwoorden": {
-    "200": 137
+    "200": 114
    }
   },
   {
@@ -5372,18 +5376,18 @@
   {
    "name": "Verkadefabriek (theater en muziek)",
    "type": "thea",
-   "items": 307,
+   "items": 296,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "verkadefabriek.nl",
    "antwoorden": {
-    "200": 72
+    "200": 56
    }
   },
   {
    "name": "Wilminktheater & Muziekcentrum",
    "type": "thea",
-   "items": 293,
+   "items": 290,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "wilminktheater.nl",
@@ -5394,7 +5398,7 @@
   {
    "name": "Zeelandtheaters (Schouwburg Middelburg, De Mythe Goes, Scheldetheater Terneuzen)",
    "type": "thea",
-   "items": 163,
+   "items": 162,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "zeelandtheaters.nl",
@@ -5405,12 +5409,12 @@
   {
    "name": "Zwolse Theaters (De Spiegel & Odeon)",
    "type": "thea",
-   "items": 292,
+   "items": 291,
    "niet_op_tijd": false,
    "lokaal": false,
    "site": "zwolsetheaters.nl",
    "antwoorden": {
-    "200": 445
+    "200": 443
    }
   }
  ]
